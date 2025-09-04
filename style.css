@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 * {
   padding: 0;
   margin: 0;
@@ -153,7 +154,7 @@ header #offcanvasExample {
 }
 
 .hero_section2 .container {
-  padding: 5px 0;
+padding-bottom: 50px;
 }
 
 .hero_section2 .icons {
@@ -189,16 +190,16 @@ main {
   display: flex;
   justify-content: center;
   background-color: #e5e5e5;
-  padding: 160px 0;
+  padding: 180px 0;
   position: relative;
   z-index: 1;
 }
 
 main .text {
-  width: 380px;
+  width: 440px;
   max-width: 100%;
   background-color: white;
-  padding: 50px;
+  padding: 100px 50px;
   position: absolute;
   top: 30%;
   left: 20%;
@@ -238,9 +239,9 @@ main .text button:hover {
 
 
 main .image img {
-  width: 580px;
+  width: 700px;
   max-width: 100%;
-  height: 490px;
+  height: 600px;
   object-fit: cover;
   border-radius: 0;
 }
@@ -258,7 +259,7 @@ main .circle {
 
 @media (max-width: 767px) {
   main {
-    padding: 80px 10px;
+    padding: 150px 10px;
   }
 
   main .text {
@@ -297,6 +298,7 @@ main .circle {
 
 
   
+/* style.css */
 nav {
   width: 100%;
   min-height: 100vh;               
@@ -305,7 +307,7 @@ nav {
   background-position: center;
   background-repeat: no-repeat;
   display: grid;
-  grid-template-columns: repeat(3, auto);
+  grid-template-columns: repeat(3, 1fr);
   gap: 25px;
   justify-content: center;
   align-content: center;
@@ -313,15 +315,17 @@ nav {
   overflow: hidden;                 
 }
 
-
-.card {
+nav .card {
   color: white;
-  background-color: rgba(0, 0, 0, 0.45);
-  padding: 30px 20px;
-  width: 350px;
+  background-color:#29272795;
+  padding: 25px 18px;
   border-radius: 10px;
   text-align: left;
+  width: 500px;   /* 👈 قللنا العرض */
+  max-width: 100%; 
+  margin: auto;
 }
+
 
 nav h2 {
   width: 80px;
@@ -332,7 +336,6 @@ nav h2 {
   font-weight: bold;
   font-size: 30px;
   color: #fff;
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -381,25 +384,155 @@ nav a {
 
 nav a:hover {
   opacity: 70%;
+
+}
+
+@media (max-width: 767px) {
+  nav {
+    grid-template-columns: 1fr;
+  }
 }
 
 
 
+.section {
+  width: 100%;
+  padding: 400px 0;
+  position: relative;
+}
+
+.section .bg-red {
+  width: 80%;
+  padding: 280px;
+  background-color: red;
+  float: right;
+  position: relative;
+  z-index: 1;
+}
+
+.section .image img {
+  position: absolute;
+  top: 30%;
+  left: 25%;
+  width: 850px;
+  max-width: 100%;
+  height: 650px;
+  max-height: 100%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+
+.section .circle {
+  position: absolute;
+  top: 10%;
+  left: 65%;
+  width: 150px;
+  height: 150px;
+  background-color: red;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.section .content .text {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  max-width: 90%;
+  padding: 60px 40px;
+  background-color: white;
+  z-index: 4;
+}
+
+.section .content h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.section .content p {
+  text-align: justify;
+  opacity: 70%;
+}
+
+.section span {
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.section a {
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+.section .button a {
+  background-color: red;
+  padding: 12px 60px;
+  border-radius: 50px;
+  color: white;
+}
+
+
 @media screen and (max-width: 767px) {
-  nav {
-    grid-template-columns: 1fr;   
-    padding: 40px 20
-    px;
-  
- 
+  .section {
+    padding: 250px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: visible;
   }
-  .card {
+
+  .section .circle {
+    order: -1;
+    position: relative;
+    top: 0%;
+    left: 40%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    margin-bottom: 110px;   
+  }
+
+  .section .bg-red {
+    order: 0;
     width: 100%;
-    max-width: 300px;
-    text-align: center;
+    padding: 150px 0;
+    margin: 0 auto;
+    /* z-index: 1; */
   }
-  nav .title {
+
+  .section .image {
+    order: 1;
+    position: relative;
+    width: 100%;
+    display: flex;
     justify-content: center;
+    z-index: 2;
+  }
+
+  .section .image img {
+    position: relative;
+    top: -400px;   
+    left: 30%;
+    transform: translateX(-50%);
+    width: 65%;
+    height: auto;
+    max-height: 280px;
+  }
+
+  .section .content .text {
+    order: 2;
+    position: relative;
+    top: -120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    padding: 30px 20px;
+    z-index: 3;
+    margin-bottom: 0;
   }
 }
 
