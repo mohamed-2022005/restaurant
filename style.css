@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Story+Script&display=swap');
+
 * {
   padding: 0;
   margin: 0;
@@ -252,8 +253,8 @@ main .circle {
   background-color: red;
   border-radius: 50%;
   position: absolute;
-  top: 10px;
-  left: 60%;
+  top: 6%;
+  left: 61%;
   z-index: -1;
 }
 
@@ -289,16 +290,12 @@ main .circle {
   }
 
   main .circle {
-    width: 120px;
-    height: 120px;
+    width: 100px;
+    height: 100px;
     top: 10px;
     left: 60%;
   }
 }
-
-
-  
-/* style.css */
 nav {
   width: 100%;
   min-height: 100vh;               
@@ -307,7 +304,7 @@ nav {
   background-position: center;
   background-repeat: no-repeat;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, auto); 
   gap: 25px;
   justify-content: center;
   align-content: center;
@@ -318,14 +315,12 @@ nav {
 nav .card {
   color: white;
   background-color:#29272795;
-  padding: 25px 18px;
+  padding: 30px 20px;
+  width: 500px;  
+  max-width: 100%;
   border-radius: 10px;
   text-align: left;
-  width: 500px;   /* 👈 قللنا العرض */
-  max-width: 100%; 
-  margin: auto;
 }
-
 
 nav h2 {
   width: 80px;
@@ -340,6 +335,7 @@ nav h2 {
   justify-content: center;
   align-items: center;
   margin: 0;
+  font-family: "Story Script", sans-serif;
 }
 
 nav .title {
@@ -350,6 +346,7 @@ nav .title {
 }
 
 nav p {
+
   max-width: 100%;
   opacity: 70%;
   margin-top: 10px;
@@ -384,21 +381,40 @@ nav a {
 
 nav a:hover {
   opacity: 70%;
-
 }
-
-@media (max-width: 767px) {
+@media screen and (max-width: 967px) and (min-width: 601px) {
   nav {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+
+
+
+  }
+  nav .card {
+    width: 300px;
   }
 }
 
+@media screen and (max-width: 767px) {
+  nav {
+    grid-template-columns: repeat(1, 1fr);
+  
+  }
+  nav .card {
+    width: 100%;
+  }
+  nav h2 {
+  width: 70px;
+  height: 60px;
+}
+}
 
 
 .section {
   width: 100%;
-  padding: 400px 0;
+  height: 100vh;
+  padding: 350px 0;
   position: relative;
+  background-color: #e5e5e5;
 }
 
 .section .bg-red {
@@ -412,7 +428,7 @@ nav a:hover {
 
 .section .image img {
   position: absolute;
-  top: 30%;
+  top: 20%;
   left: 25%;
   width: 850px;
   max-width: 100%;
@@ -425,8 +441,8 @@ nav a:hover {
 
 .section .circle {
   position: absolute;
-  top: 10%;
-  left: 65%;
+  top: 2%;
+  left:68%;
   width: 150px;
   height: 150px;
   background-color: red;
@@ -478,7 +494,7 @@ nav a:hover {
 
 @media screen and (max-width: 767px) {
   .section {
-    padding: 250px 0;
+    padding:50px 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -536,4 +552,98 @@ nav a:hover {
   }
 }
 
+.menu-home {
+  /* margin: 80px 0; */
+  width: 100%;
+  background-image: url("./3007283.jpg");
+  min-height: 75vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
+}
+
+
+.menu-home .content-home {
+  max-width: 800px;
+  /* padding: 40px 20px; */
+  margin-right: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.content-home h4 {
+  font-size: clamp(18px, 4vw, 36px);
+}
+
+.content-home h2 {
+  font-size: clamp(32px, 8vw, 80px);
+  font-weight: bold;
+}
+
+.content-home .Freepik {
+  font-size: clamp(14px, 2vw, 22px);
+}
+
+.content-home .Freepik a {
+  text-decoration: none;
+  color: white;
+  border-bottom: 1px solid red;
+  padding-bottom: 3px;
+
+}
+
+.content-home .Freepik a:hover {
+  border-bottom: 1px solid white;
+}
+
+.content-home .button {
+  margin-top: 30px;
+}
+
+.content-home .button a {
+  font-size: 16px;
+  background-color: red;
+  padding: 16px 50px;
+  border-radius: 50px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.content-home .button a:hover {
+  opacity: 0.7;
+}
+
+@media screen and (max-width: 767px) {
+
+  .menu-home .content-home {
+    padding: 20px 15px;
+     margin-right:  0;
+     margin: 120px 0;
+     
+
+  }
+
+  .content-home h4 {
+    font-size: clamp(20px, 3.5vw, 32px);
+  }
+  .menu-home .content-home span{
+    font-size: 16px;
+  }
+
+  .content-home h2 {
+    font-size: clamp(40px, 7vw, 60px);
+  }
+
+  .content-home .button a {
+    font-size: 14px;
+    padding: 8px 25px;
+  }
+}
