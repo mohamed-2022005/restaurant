@@ -1,0 +1,11 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <!-- تعريف pattern بخطوط حمراء -->
+  <defs>
+    <pattern id="red-stripes" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="red" stroke-width="4"></line>
+    </pattern>
+  </defs>
+
+  <!-- الدائرة اللي فيها الخطوط -->
+  <circle cx="80" cy="80" r="70" fill="url(#red-stripes)"></circle>
+</svg>
