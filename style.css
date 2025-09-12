@@ -1184,10 +1184,10 @@ nav a:hover {
 
 
   .main-website .img-1 {
-    width: 90px;
-    height: 90px;
-    top: 920px;
-    left: 10%;
+    width: 100px;
+    height: 100px;
+    top: 860px;
+    left: 8%;
     transform: translateX(-50%);
     z-index: 5;
     margin: 20px auto;
