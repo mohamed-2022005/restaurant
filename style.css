@@ -1194,12 +1194,12 @@ nav a:hover {
   }
 
   .main-website .bg {
-    width: 80px;
-    height: 80px;
+    width: 70px;
+    height: 70px;
  
   
-    top:330px;
-    left: 90%;
+    top:340px;
+    left: 88%;
     transform: translateX(-50%);
     z-index: -1;
     margin: 20px auto;
